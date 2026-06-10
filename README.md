@@ -1,27 +1,38 @@
-﻿# BookNest
+﻿# Zero Trust Gateway
 
-도서 리뷰, 추천, 독서 기록을 공유하는 커뮤니티 플랫폼
+Zero Trust Gateway evaluates identity, device posture, and resource policy before granting short-lived application access.
 
-## Tech Stack
+> Portfolio concept project focused on practical AI and cybersecurity workflows.
 
-spring-boot, java, jpa, mysql, community, review
+## Core Features
 
-## Main Features
+- Identity-aware reverse proxy
+- Device posture and risk evaluation
+- Policy-based resource authorization
+- Short-lived session and token management
 
-- Book review CRUD API
-- Reading history timeline
-- Recommended book list endpoint
+## Technology
 
-## API Preview
+`golang` | `oauth2` | `jwt` | `postgresql` | `redis` | `docker`
 
-`http
-GET /api/booknest
-`
+## Architecture
 
-## Run
+1. Go handles the policy enforcement proxy.
+1. OAuth2 integrates external identity providers.
+1. PostgreSQL stores policies and access history.
+1. Redis manages short-lived sessions and revocation state.
 
-`ash
-./gradlew bootRun
-`
+## Security Principles
 
-This repository is a portfolio dummy project prepared for a Spring Boot MVC portfolio assignment.
+- Default-deny access policy
+- Short-lived signed JWT credentials
+- Continuous session re-evaluation
+- Administrative changes recorded in audit logs
+
+## Project Status
+
+This repository contains a portfolio-ready system design and metadata set. The scope is intentionally limited to a demonstrable concept rather than a production deployment.
+
+## License
+
+MIT License
